@@ -1,0 +1,866 @@
+jahr;datum;wochentag;name;land;bundesland;bundesweit
+2026;2026-01-01;Do;Neujahr;BW;Baden-Württemberg;ja
+2026;2026-01-06;Di;Heilige Drei Könige;BW;Baden-Württemberg;nein
+2026;2026-04-03;Fr;Karfreitag;BW;Baden-Württemberg;ja
+2026;2026-04-06;Mo;Ostermontag;BW;Baden-Württemberg;ja
+2026;2026-05-01;Fr;Tag der Arbeit;BW;Baden-Württemberg;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;BW;Baden-Württemberg;ja
+2026;2026-05-25;Mo;Pfingstmontag;BW;Baden-Württemberg;ja
+2026;2026-06-04;Do;Fronleichnam;BW;Baden-Württemberg;nein
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;BW;Baden-Württemberg;ja
+2026;2026-11-01;So;Allerheiligen;BW;Baden-Württemberg;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;BW;Baden-Württemberg;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;BW;Baden-Württemberg;ja
+2026;2026-01-01;Do;Neujahr;BY;Bayern;ja
+2026;2026-01-06;Di;Heilige Drei Könige;BY;Bayern;nein
+2026;2026-04-03;Fr;Karfreitag;BY;Bayern;ja
+2026;2026-04-06;Mo;Ostermontag;BY;Bayern;ja
+2026;2026-05-01;Fr;Tag der Arbeit;BY;Bayern;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;BY;Bayern;ja
+2026;2026-05-25;Mo;Pfingstmontag;BY;Bayern;ja
+2026;2026-06-04;Do;Fronleichnam;BY;Bayern;nein
+2026;2026-08-15;Sa;Mariä Himmelfahrt;BY;Bayern;nein
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;BY;Bayern;ja
+2026;2026-11-01;So;Allerheiligen;BY;Bayern;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;BY;Bayern;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;BY;Bayern;ja
+2026;2026-01-01;Do;Neujahr;BE;Berlin;ja
+2026;2026-03-08;So;Internationaler Frauentag;BE;Berlin;nein
+2026;2026-04-03;Fr;Karfreitag;BE;Berlin;ja
+2026;2026-04-06;Mo;Ostermontag;BE;Berlin;ja
+2026;2026-05-01;Fr;Tag der Arbeit;BE;Berlin;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;BE;Berlin;ja
+2026;2026-05-25;Mo;Pfingstmontag;BE;Berlin;ja
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;BE;Berlin;ja
+2026;2026-12-25;Fr;1. Weihnachtstag;BE;Berlin;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;BE;Berlin;ja
+2026;2026-01-01;Do;Neujahr;BB;Brandenburg;ja
+2026;2026-04-03;Fr;Karfreitag;BB;Brandenburg;ja
+2026;2026-04-06;Mo;Ostermontag;BB;Brandenburg;ja
+2026;2026-05-01;Fr;Tag der Arbeit;BB;Brandenburg;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;BB;Brandenburg;ja
+2026;2026-05-25;Mo;Pfingstmontag;BB;Brandenburg;ja
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;BB;Brandenburg;ja
+2026;2026-10-31;Sa;Reformationstag;BB;Brandenburg;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;BB;Brandenburg;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;BB;Brandenburg;ja
+2026;2026-01-01;Do;Neujahr;HB;Bremen;ja
+2026;2026-04-03;Fr;Karfreitag;HB;Bremen;ja
+2026;2026-04-06;Mo;Ostermontag;HB;Bremen;ja
+2026;2026-05-01;Fr;Tag der Arbeit;HB;Bremen;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;HB;Bremen;ja
+2026;2026-05-25;Mo;Pfingstmontag;HB;Bremen;ja
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;HB;Bremen;ja
+2026;2026-10-31;Sa;Reformationstag;HB;Bremen;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;HB;Bremen;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;HB;Bremen;ja
+2026;2026-01-01;Do;Neujahr;HH;Hamburg;ja
+2026;2026-04-03;Fr;Karfreitag;HH;Hamburg;ja
+2026;2026-04-06;Mo;Ostermontag;HH;Hamburg;ja
+2026;2026-05-01;Fr;Tag der Arbeit;HH;Hamburg;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;HH;Hamburg;ja
+2026;2026-05-25;Mo;Pfingstmontag;HH;Hamburg;ja
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;HH;Hamburg;ja
+2026;2026-10-31;Sa;Reformationstag;HH;Hamburg;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;HH;Hamburg;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;HH;Hamburg;ja
+2026;2026-01-01;Do;Neujahr;HE;Hessen;ja
+2026;2026-04-03;Fr;Karfreitag;HE;Hessen;ja
+2026;2026-04-06;Mo;Ostermontag;HE;Hessen;ja
+2026;2026-05-01;Fr;Tag der Arbeit;HE;Hessen;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;HE;Hessen;ja
+2026;2026-05-25;Mo;Pfingstmontag;HE;Hessen;ja
+2026;2026-06-04;Do;Fronleichnam;HE;Hessen;nein
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;HE;Hessen;ja
+2026;2026-12-25;Fr;1. Weihnachtstag;HE;Hessen;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;HE;Hessen;ja
+2026;2026-01-01;Do;Neujahr;MV;Mecklenburg-Vorpommern;ja
+2026;2026-03-08;So;Internationaler Frauentag;MV;Mecklenburg-Vorpommern;nein
+2026;2026-04-03;Fr;Karfreitag;MV;Mecklenburg-Vorpommern;ja
+2026;2026-04-06;Mo;Ostermontag;MV;Mecklenburg-Vorpommern;ja
+2026;2026-05-01;Fr;Tag der Arbeit;MV;Mecklenburg-Vorpommern;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;MV;Mecklenburg-Vorpommern;ja
+2026;2026-05-25;Mo;Pfingstmontag;MV;Mecklenburg-Vorpommern;ja
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;MV;Mecklenburg-Vorpommern;ja
+2026;2026-10-31;Sa;Reformationstag;MV;Mecklenburg-Vorpommern;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2026;2026-01-01;Do;Neujahr;NI;Niedersachsen;ja
+2026;2026-04-03;Fr;Karfreitag;NI;Niedersachsen;ja
+2026;2026-04-06;Mo;Ostermontag;NI;Niedersachsen;ja
+2026;2026-05-01;Fr;Tag der Arbeit;NI;Niedersachsen;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;NI;Niedersachsen;ja
+2026;2026-05-25;Mo;Pfingstmontag;NI;Niedersachsen;ja
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;NI;Niedersachsen;ja
+2026;2026-10-31;Sa;Reformationstag;NI;Niedersachsen;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;NI;Niedersachsen;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;NI;Niedersachsen;ja
+2026;2026-01-01;Do;Neujahr;NW;Nordrhein-Westfalen;ja
+2026;2026-04-03;Fr;Karfreitag;NW;Nordrhein-Westfalen;ja
+2026;2026-04-06;Mo;Ostermontag;NW;Nordrhein-Westfalen;ja
+2026;2026-05-01;Fr;Tag der Arbeit;NW;Nordrhein-Westfalen;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;NW;Nordrhein-Westfalen;ja
+2026;2026-05-25;Mo;Pfingstmontag;NW;Nordrhein-Westfalen;ja
+2026;2026-06-04;Do;Fronleichnam;NW;Nordrhein-Westfalen;nein
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;NW;Nordrhein-Westfalen;ja
+2026;2026-11-01;So;Allerheiligen;NW;Nordrhein-Westfalen;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2026;2026-01-01;Do;Neujahr;RP;Rheinland-Pfalz;ja
+2026;2026-04-03;Fr;Karfreitag;RP;Rheinland-Pfalz;ja
+2026;2026-04-06;Mo;Ostermontag;RP;Rheinland-Pfalz;ja
+2026;2026-05-01;Fr;Tag der Arbeit;RP;Rheinland-Pfalz;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;RP;Rheinland-Pfalz;ja
+2026;2026-05-25;Mo;Pfingstmontag;RP;Rheinland-Pfalz;ja
+2026;2026-06-04;Do;Fronleichnam;RP;Rheinland-Pfalz;nein
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;RP;Rheinland-Pfalz;ja
+2026;2026-11-01;So;Allerheiligen;RP;Rheinland-Pfalz;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2026;2026-01-01;Do;Neujahr;SL;Saarland;ja
+2026;2026-04-03;Fr;Karfreitag;SL;Saarland;ja
+2026;2026-04-06;Mo;Ostermontag;SL;Saarland;ja
+2026;2026-05-01;Fr;Tag der Arbeit;SL;Saarland;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;SL;Saarland;ja
+2026;2026-05-25;Mo;Pfingstmontag;SL;Saarland;ja
+2026;2026-06-04;Do;Fronleichnam;SL;Saarland;nein
+2026;2026-08-15;Sa;Mariä Himmelfahrt;SL;Saarland;nein
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;SL;Saarland;ja
+2026;2026-11-01;So;Allerheiligen;SL;Saarland;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;SL;Saarland;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;SL;Saarland;ja
+2026;2026-01-01;Do;Neujahr;SN;Sachsen;ja
+2026;2026-04-03;Fr;Karfreitag;SN;Sachsen;ja
+2026;2026-04-06;Mo;Ostermontag;SN;Sachsen;ja
+2026;2026-05-01;Fr;Tag der Arbeit;SN;Sachsen;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;SN;Sachsen;ja
+2026;2026-05-25;Mo;Pfingstmontag;SN;Sachsen;ja
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;SN;Sachsen;ja
+2026;2026-10-31;Sa;Reformationstag;SN;Sachsen;nein
+2026;2026-11-18;Mi;Buß- und Bettag;SN;Sachsen;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;SN;Sachsen;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;SN;Sachsen;ja
+2026;2026-01-01;Do;Neujahr;ST;Sachsen-Anhalt;ja
+2026;2026-01-06;Di;Heilige Drei Könige;ST;Sachsen-Anhalt;nein
+2026;2026-04-03;Fr;Karfreitag;ST;Sachsen-Anhalt;ja
+2026;2026-04-06;Mo;Ostermontag;ST;Sachsen-Anhalt;ja
+2026;2026-05-01;Fr;Tag der Arbeit;ST;Sachsen-Anhalt;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;ST;Sachsen-Anhalt;ja
+2026;2026-05-25;Mo;Pfingstmontag;ST;Sachsen-Anhalt;ja
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;ST;Sachsen-Anhalt;ja
+2026;2026-10-31;Sa;Reformationstag;ST;Sachsen-Anhalt;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2026;2026-01-01;Do;Neujahr;SH;Schleswig-Holstein;ja
+2026;2026-04-03;Fr;Karfreitag;SH;Schleswig-Holstein;ja
+2026;2026-04-06;Mo;Ostermontag;SH;Schleswig-Holstein;ja
+2026;2026-05-01;Fr;Tag der Arbeit;SH;Schleswig-Holstein;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;SH;Schleswig-Holstein;ja
+2026;2026-05-25;Mo;Pfingstmontag;SH;Schleswig-Holstein;ja
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;SH;Schleswig-Holstein;ja
+2026;2026-10-31;Sa;Reformationstag;SH;Schleswig-Holstein;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;SH;Schleswig-Holstein;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;SH;Schleswig-Holstein;ja
+2026;2026-01-01;Do;Neujahr;TH;Thüringen;ja
+2026;2026-04-03;Fr;Karfreitag;TH;Thüringen;ja
+2026;2026-04-06;Mo;Ostermontag;TH;Thüringen;ja
+2026;2026-05-01;Fr;Tag der Arbeit;TH;Thüringen;ja
+2026;2026-05-14;Do;Christi Himmelfahrt;TH;Thüringen;ja
+2026;2026-05-25;Mo;Pfingstmontag;TH;Thüringen;ja
+2026;2026-09-20;So;Weltkindertag;TH;Thüringen;nein
+2026;2026-10-03;Sa;Tag der Deutschen Einheit;TH;Thüringen;ja
+2026;2026-10-31;Sa;Reformationstag;TH;Thüringen;nein
+2026;2026-12-25;Fr;1. Weihnachtstag;TH;Thüringen;ja
+2026;2026-12-26;Sa;2. Weihnachtstag;TH;Thüringen;ja
+2027;2027-01-01;Fr;Neujahr;BW;Baden-Württemberg;ja
+2027;2027-01-06;Mi;Heilige Drei Könige;BW;Baden-Württemberg;nein
+2027;2027-03-26;Fr;Karfreitag;BW;Baden-Württemberg;ja
+2027;2027-03-29;Mo;Ostermontag;BW;Baden-Württemberg;ja
+2027;2027-05-01;Sa;Tag der Arbeit;BW;Baden-Württemberg;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;BW;Baden-Württemberg;ja
+2027;2027-05-17;Mo;Pfingstmontag;BW;Baden-Württemberg;ja
+2027;2027-05-27;Do;Fronleichnam;BW;Baden-Württemberg;nein
+2027;2027-10-03;So;Tag der Deutschen Einheit;BW;Baden-Württemberg;ja
+2027;2027-11-01;Mo;Allerheiligen;BW;Baden-Württemberg;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;BW;Baden-Württemberg;ja
+2027;2027-12-26;So;2. Weihnachtstag;BW;Baden-Württemberg;ja
+2027;2027-01-01;Fr;Neujahr;BY;Bayern;ja
+2027;2027-01-06;Mi;Heilige Drei Könige;BY;Bayern;nein
+2027;2027-03-26;Fr;Karfreitag;BY;Bayern;ja
+2027;2027-03-29;Mo;Ostermontag;BY;Bayern;ja
+2027;2027-05-01;Sa;Tag der Arbeit;BY;Bayern;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;BY;Bayern;ja
+2027;2027-05-17;Mo;Pfingstmontag;BY;Bayern;ja
+2027;2027-05-27;Do;Fronleichnam;BY;Bayern;nein
+2027;2027-08-15;So;Mariä Himmelfahrt;BY;Bayern;nein
+2027;2027-10-03;So;Tag der Deutschen Einheit;BY;Bayern;ja
+2027;2027-11-01;Mo;Allerheiligen;BY;Bayern;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;BY;Bayern;ja
+2027;2027-12-26;So;2. Weihnachtstag;BY;Bayern;ja
+2027;2027-01-01;Fr;Neujahr;BE;Berlin;ja
+2027;2027-03-08;Mo;Internationaler Frauentag;BE;Berlin;nein
+2027;2027-03-26;Fr;Karfreitag;BE;Berlin;ja
+2027;2027-03-29;Mo;Ostermontag;BE;Berlin;ja
+2027;2027-05-01;Sa;Tag der Arbeit;BE;Berlin;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;BE;Berlin;ja
+2027;2027-05-17;Mo;Pfingstmontag;BE;Berlin;ja
+2027;2027-10-03;So;Tag der Deutschen Einheit;BE;Berlin;ja
+2027;2027-12-25;Sa;1. Weihnachtstag;BE;Berlin;ja
+2027;2027-12-26;So;2. Weihnachtstag;BE;Berlin;ja
+2027;2027-01-01;Fr;Neujahr;BB;Brandenburg;ja
+2027;2027-03-26;Fr;Karfreitag;BB;Brandenburg;ja
+2027;2027-03-29;Mo;Ostermontag;BB;Brandenburg;ja
+2027;2027-05-01;Sa;Tag der Arbeit;BB;Brandenburg;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;BB;Brandenburg;ja
+2027;2027-05-17;Mo;Pfingstmontag;BB;Brandenburg;ja
+2027;2027-10-03;So;Tag der Deutschen Einheit;BB;Brandenburg;ja
+2027;2027-10-31;So;Reformationstag;BB;Brandenburg;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;BB;Brandenburg;ja
+2027;2027-12-26;So;2. Weihnachtstag;BB;Brandenburg;ja
+2027;2027-01-01;Fr;Neujahr;HB;Bremen;ja
+2027;2027-03-26;Fr;Karfreitag;HB;Bremen;ja
+2027;2027-03-29;Mo;Ostermontag;HB;Bremen;ja
+2027;2027-05-01;Sa;Tag der Arbeit;HB;Bremen;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;HB;Bremen;ja
+2027;2027-05-17;Mo;Pfingstmontag;HB;Bremen;ja
+2027;2027-10-03;So;Tag der Deutschen Einheit;HB;Bremen;ja
+2027;2027-10-31;So;Reformationstag;HB;Bremen;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;HB;Bremen;ja
+2027;2027-12-26;So;2. Weihnachtstag;HB;Bremen;ja
+2027;2027-01-01;Fr;Neujahr;HH;Hamburg;ja
+2027;2027-03-26;Fr;Karfreitag;HH;Hamburg;ja
+2027;2027-03-29;Mo;Ostermontag;HH;Hamburg;ja
+2027;2027-05-01;Sa;Tag der Arbeit;HH;Hamburg;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;HH;Hamburg;ja
+2027;2027-05-17;Mo;Pfingstmontag;HH;Hamburg;ja
+2027;2027-10-03;So;Tag der Deutschen Einheit;HH;Hamburg;ja
+2027;2027-10-31;So;Reformationstag;HH;Hamburg;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;HH;Hamburg;ja
+2027;2027-12-26;So;2. Weihnachtstag;HH;Hamburg;ja
+2027;2027-01-01;Fr;Neujahr;HE;Hessen;ja
+2027;2027-03-26;Fr;Karfreitag;HE;Hessen;ja
+2027;2027-03-29;Mo;Ostermontag;HE;Hessen;ja
+2027;2027-05-01;Sa;Tag der Arbeit;HE;Hessen;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;HE;Hessen;ja
+2027;2027-05-17;Mo;Pfingstmontag;HE;Hessen;ja
+2027;2027-05-27;Do;Fronleichnam;HE;Hessen;nein
+2027;2027-10-03;So;Tag der Deutschen Einheit;HE;Hessen;ja
+2027;2027-12-25;Sa;1. Weihnachtstag;HE;Hessen;ja
+2027;2027-12-26;So;2. Weihnachtstag;HE;Hessen;ja
+2027;2027-01-01;Fr;Neujahr;MV;Mecklenburg-Vorpommern;ja
+2027;2027-03-08;Mo;Internationaler Frauentag;MV;Mecklenburg-Vorpommern;nein
+2027;2027-03-26;Fr;Karfreitag;MV;Mecklenburg-Vorpommern;ja
+2027;2027-03-29;Mo;Ostermontag;MV;Mecklenburg-Vorpommern;ja
+2027;2027-05-01;Sa;Tag der Arbeit;MV;Mecklenburg-Vorpommern;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;MV;Mecklenburg-Vorpommern;ja
+2027;2027-05-17;Mo;Pfingstmontag;MV;Mecklenburg-Vorpommern;ja
+2027;2027-10-03;So;Tag der Deutschen Einheit;MV;Mecklenburg-Vorpommern;ja
+2027;2027-10-31;So;Reformationstag;MV;Mecklenburg-Vorpommern;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2027;2027-12-26;So;2. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2027;2027-01-01;Fr;Neujahr;NI;Niedersachsen;ja
+2027;2027-03-26;Fr;Karfreitag;NI;Niedersachsen;ja
+2027;2027-03-29;Mo;Ostermontag;NI;Niedersachsen;ja
+2027;2027-05-01;Sa;Tag der Arbeit;NI;Niedersachsen;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;NI;Niedersachsen;ja
+2027;2027-05-17;Mo;Pfingstmontag;NI;Niedersachsen;ja
+2027;2027-10-03;So;Tag der Deutschen Einheit;NI;Niedersachsen;ja
+2027;2027-10-31;So;Reformationstag;NI;Niedersachsen;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;NI;Niedersachsen;ja
+2027;2027-12-26;So;2. Weihnachtstag;NI;Niedersachsen;ja
+2027;2027-01-01;Fr;Neujahr;NW;Nordrhein-Westfalen;ja
+2027;2027-03-26;Fr;Karfreitag;NW;Nordrhein-Westfalen;ja
+2027;2027-03-29;Mo;Ostermontag;NW;Nordrhein-Westfalen;ja
+2027;2027-05-01;Sa;Tag der Arbeit;NW;Nordrhein-Westfalen;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;NW;Nordrhein-Westfalen;ja
+2027;2027-05-17;Mo;Pfingstmontag;NW;Nordrhein-Westfalen;ja
+2027;2027-05-27;Do;Fronleichnam;NW;Nordrhein-Westfalen;nein
+2027;2027-10-03;So;Tag der Deutschen Einheit;NW;Nordrhein-Westfalen;ja
+2027;2027-11-01;Mo;Allerheiligen;NW;Nordrhein-Westfalen;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2027;2027-12-26;So;2. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2027;2027-01-01;Fr;Neujahr;RP;Rheinland-Pfalz;ja
+2027;2027-03-26;Fr;Karfreitag;RP;Rheinland-Pfalz;ja
+2027;2027-03-29;Mo;Ostermontag;RP;Rheinland-Pfalz;ja
+2027;2027-05-01;Sa;Tag der Arbeit;RP;Rheinland-Pfalz;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;RP;Rheinland-Pfalz;ja
+2027;2027-05-17;Mo;Pfingstmontag;RP;Rheinland-Pfalz;ja
+2027;2027-05-27;Do;Fronleichnam;RP;Rheinland-Pfalz;nein
+2027;2027-10-03;So;Tag der Deutschen Einheit;RP;Rheinland-Pfalz;ja
+2027;2027-11-01;Mo;Allerheiligen;RP;Rheinland-Pfalz;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2027;2027-12-26;So;2. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2027;2027-01-01;Fr;Neujahr;SL;Saarland;ja
+2027;2027-03-26;Fr;Karfreitag;SL;Saarland;ja
+2027;2027-03-29;Mo;Ostermontag;SL;Saarland;ja
+2027;2027-05-01;Sa;Tag der Arbeit;SL;Saarland;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;SL;Saarland;ja
+2027;2027-05-17;Mo;Pfingstmontag;SL;Saarland;ja
+2027;2027-05-27;Do;Fronleichnam;SL;Saarland;nein
+2027;2027-08-15;So;Mariä Himmelfahrt;SL;Saarland;nein
+2027;2027-10-03;So;Tag der Deutschen Einheit;SL;Saarland;ja
+2027;2027-11-01;Mo;Allerheiligen;SL;Saarland;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;SL;Saarland;ja
+2027;2027-12-26;So;2. Weihnachtstag;SL;Saarland;ja
+2027;2027-01-01;Fr;Neujahr;SN;Sachsen;ja
+2027;2027-03-26;Fr;Karfreitag;SN;Sachsen;ja
+2027;2027-03-29;Mo;Ostermontag;SN;Sachsen;ja
+2027;2027-05-01;Sa;Tag der Arbeit;SN;Sachsen;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;SN;Sachsen;ja
+2027;2027-05-17;Mo;Pfingstmontag;SN;Sachsen;ja
+2027;2027-10-03;So;Tag der Deutschen Einheit;SN;Sachsen;ja
+2027;2027-10-31;So;Reformationstag;SN;Sachsen;nein
+2027;2027-11-17;Mi;Buß- und Bettag;SN;Sachsen;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;SN;Sachsen;ja
+2027;2027-12-26;So;2. Weihnachtstag;SN;Sachsen;ja
+2027;2027-01-01;Fr;Neujahr;ST;Sachsen-Anhalt;ja
+2027;2027-01-06;Mi;Heilige Drei Könige;ST;Sachsen-Anhalt;nein
+2027;2027-03-26;Fr;Karfreitag;ST;Sachsen-Anhalt;ja
+2027;2027-03-29;Mo;Ostermontag;ST;Sachsen-Anhalt;ja
+2027;2027-05-01;Sa;Tag der Arbeit;ST;Sachsen-Anhalt;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;ST;Sachsen-Anhalt;ja
+2027;2027-05-17;Mo;Pfingstmontag;ST;Sachsen-Anhalt;ja
+2027;2027-10-03;So;Tag der Deutschen Einheit;ST;Sachsen-Anhalt;ja
+2027;2027-10-31;So;Reformationstag;ST;Sachsen-Anhalt;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2027;2027-12-26;So;2. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2027;2027-01-01;Fr;Neujahr;SH;Schleswig-Holstein;ja
+2027;2027-03-26;Fr;Karfreitag;SH;Schleswig-Holstein;ja
+2027;2027-03-29;Mo;Ostermontag;SH;Schleswig-Holstein;ja
+2027;2027-05-01;Sa;Tag der Arbeit;SH;Schleswig-Holstein;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;SH;Schleswig-Holstein;ja
+2027;2027-05-17;Mo;Pfingstmontag;SH;Schleswig-Holstein;ja
+2027;2027-10-03;So;Tag der Deutschen Einheit;SH;Schleswig-Holstein;ja
+2027;2027-10-31;So;Reformationstag;SH;Schleswig-Holstein;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;SH;Schleswig-Holstein;ja
+2027;2027-12-26;So;2. Weihnachtstag;SH;Schleswig-Holstein;ja
+2027;2027-01-01;Fr;Neujahr;TH;Thüringen;ja
+2027;2027-03-26;Fr;Karfreitag;TH;Thüringen;ja
+2027;2027-03-29;Mo;Ostermontag;TH;Thüringen;ja
+2027;2027-05-01;Sa;Tag der Arbeit;TH;Thüringen;ja
+2027;2027-05-06;Do;Christi Himmelfahrt;TH;Thüringen;ja
+2027;2027-05-17;Mo;Pfingstmontag;TH;Thüringen;ja
+2027;2027-09-20;Mo;Weltkindertag;TH;Thüringen;nein
+2027;2027-10-03;So;Tag der Deutschen Einheit;TH;Thüringen;ja
+2027;2027-10-31;So;Reformationstag;TH;Thüringen;nein
+2027;2027-12-25;Sa;1. Weihnachtstag;TH;Thüringen;ja
+2027;2027-12-26;So;2. Weihnachtstag;TH;Thüringen;ja
+2028;2028-01-01;Sa;Neujahr;BW;Baden-Württemberg;ja
+2028;2028-01-06;Do;Heilige Drei Könige;BW;Baden-Württemberg;nein
+2028;2028-04-14;Fr;Karfreitag;BW;Baden-Württemberg;ja
+2028;2028-04-17;Mo;Ostermontag;BW;Baden-Württemberg;ja
+2028;2028-05-01;Mo;Tag der Arbeit;BW;Baden-Württemberg;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;BW;Baden-Württemberg;ja
+2028;2028-06-05;Mo;Pfingstmontag;BW;Baden-Württemberg;ja
+2028;2028-06-15;Do;Fronleichnam;BW;Baden-Württemberg;nein
+2028;2028-10-03;Di;Tag der Deutschen Einheit;BW;Baden-Württemberg;ja
+2028;2028-11-01;Mi;Allerheiligen;BW;Baden-Württemberg;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;BW;Baden-Württemberg;ja
+2028;2028-12-26;Di;2. Weihnachtstag;BW;Baden-Württemberg;ja
+2028;2028-01-01;Sa;Neujahr;BY;Bayern;ja
+2028;2028-01-06;Do;Heilige Drei Könige;BY;Bayern;nein
+2028;2028-04-14;Fr;Karfreitag;BY;Bayern;ja
+2028;2028-04-17;Mo;Ostermontag;BY;Bayern;ja
+2028;2028-05-01;Mo;Tag der Arbeit;BY;Bayern;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;BY;Bayern;ja
+2028;2028-06-05;Mo;Pfingstmontag;BY;Bayern;ja
+2028;2028-06-15;Do;Fronleichnam;BY;Bayern;nein
+2028;2028-08-15;Di;Mariä Himmelfahrt;BY;Bayern;nein
+2028;2028-10-03;Di;Tag der Deutschen Einheit;BY;Bayern;ja
+2028;2028-11-01;Mi;Allerheiligen;BY;Bayern;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;BY;Bayern;ja
+2028;2028-12-26;Di;2. Weihnachtstag;BY;Bayern;ja
+2028;2028-01-01;Sa;Neujahr;BE;Berlin;ja
+2028;2028-03-08;Mi;Internationaler Frauentag;BE;Berlin;nein
+2028;2028-04-14;Fr;Karfreitag;BE;Berlin;ja
+2028;2028-04-17;Mo;Ostermontag;BE;Berlin;ja
+2028;2028-05-01;Mo;Tag der Arbeit;BE;Berlin;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;BE;Berlin;ja
+2028;2028-06-05;Mo;Pfingstmontag;BE;Berlin;ja
+2028;2028-10-03;Di;Tag der Deutschen Einheit;BE;Berlin;ja
+2028;2028-12-25;Mo;1. Weihnachtstag;BE;Berlin;ja
+2028;2028-12-26;Di;2. Weihnachtstag;BE;Berlin;ja
+2028;2028-01-01;Sa;Neujahr;BB;Brandenburg;ja
+2028;2028-04-14;Fr;Karfreitag;BB;Brandenburg;ja
+2028;2028-04-17;Mo;Ostermontag;BB;Brandenburg;ja
+2028;2028-05-01;Mo;Tag der Arbeit;BB;Brandenburg;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;BB;Brandenburg;ja
+2028;2028-06-05;Mo;Pfingstmontag;BB;Brandenburg;ja
+2028;2028-10-03;Di;Tag der Deutschen Einheit;BB;Brandenburg;ja
+2028;2028-10-31;Di;Reformationstag;BB;Brandenburg;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;BB;Brandenburg;ja
+2028;2028-12-26;Di;2. Weihnachtstag;BB;Brandenburg;ja
+2028;2028-01-01;Sa;Neujahr;HB;Bremen;ja
+2028;2028-04-14;Fr;Karfreitag;HB;Bremen;ja
+2028;2028-04-17;Mo;Ostermontag;HB;Bremen;ja
+2028;2028-05-01;Mo;Tag der Arbeit;HB;Bremen;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;HB;Bremen;ja
+2028;2028-06-05;Mo;Pfingstmontag;HB;Bremen;ja
+2028;2028-10-03;Di;Tag der Deutschen Einheit;HB;Bremen;ja
+2028;2028-10-31;Di;Reformationstag;HB;Bremen;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;HB;Bremen;ja
+2028;2028-12-26;Di;2. Weihnachtstag;HB;Bremen;ja
+2028;2028-01-01;Sa;Neujahr;HH;Hamburg;ja
+2028;2028-04-14;Fr;Karfreitag;HH;Hamburg;ja
+2028;2028-04-17;Mo;Ostermontag;HH;Hamburg;ja
+2028;2028-05-01;Mo;Tag der Arbeit;HH;Hamburg;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;HH;Hamburg;ja
+2028;2028-06-05;Mo;Pfingstmontag;HH;Hamburg;ja
+2028;2028-10-03;Di;Tag der Deutschen Einheit;HH;Hamburg;ja
+2028;2028-10-31;Di;Reformationstag;HH;Hamburg;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;HH;Hamburg;ja
+2028;2028-12-26;Di;2. Weihnachtstag;HH;Hamburg;ja
+2028;2028-01-01;Sa;Neujahr;HE;Hessen;ja
+2028;2028-04-14;Fr;Karfreitag;HE;Hessen;ja
+2028;2028-04-17;Mo;Ostermontag;HE;Hessen;ja
+2028;2028-05-01;Mo;Tag der Arbeit;HE;Hessen;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;HE;Hessen;ja
+2028;2028-06-05;Mo;Pfingstmontag;HE;Hessen;ja
+2028;2028-06-15;Do;Fronleichnam;HE;Hessen;nein
+2028;2028-10-03;Di;Tag der Deutschen Einheit;HE;Hessen;ja
+2028;2028-12-25;Mo;1. Weihnachtstag;HE;Hessen;ja
+2028;2028-12-26;Di;2. Weihnachtstag;HE;Hessen;ja
+2028;2028-01-01;Sa;Neujahr;MV;Mecklenburg-Vorpommern;ja
+2028;2028-03-08;Mi;Internationaler Frauentag;MV;Mecklenburg-Vorpommern;nein
+2028;2028-04-14;Fr;Karfreitag;MV;Mecklenburg-Vorpommern;ja
+2028;2028-04-17;Mo;Ostermontag;MV;Mecklenburg-Vorpommern;ja
+2028;2028-05-01;Mo;Tag der Arbeit;MV;Mecklenburg-Vorpommern;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;MV;Mecklenburg-Vorpommern;ja
+2028;2028-06-05;Mo;Pfingstmontag;MV;Mecklenburg-Vorpommern;ja
+2028;2028-10-03;Di;Tag der Deutschen Einheit;MV;Mecklenburg-Vorpommern;ja
+2028;2028-10-31;Di;Reformationstag;MV;Mecklenburg-Vorpommern;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2028;2028-12-26;Di;2. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2028;2028-01-01;Sa;Neujahr;NI;Niedersachsen;ja
+2028;2028-04-14;Fr;Karfreitag;NI;Niedersachsen;ja
+2028;2028-04-17;Mo;Ostermontag;NI;Niedersachsen;ja
+2028;2028-05-01;Mo;Tag der Arbeit;NI;Niedersachsen;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;NI;Niedersachsen;ja
+2028;2028-06-05;Mo;Pfingstmontag;NI;Niedersachsen;ja
+2028;2028-10-03;Di;Tag der Deutschen Einheit;NI;Niedersachsen;ja
+2028;2028-10-31;Di;Reformationstag;NI;Niedersachsen;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;NI;Niedersachsen;ja
+2028;2028-12-26;Di;2. Weihnachtstag;NI;Niedersachsen;ja
+2028;2028-01-01;Sa;Neujahr;NW;Nordrhein-Westfalen;ja
+2028;2028-04-14;Fr;Karfreitag;NW;Nordrhein-Westfalen;ja
+2028;2028-04-17;Mo;Ostermontag;NW;Nordrhein-Westfalen;ja
+2028;2028-05-01;Mo;Tag der Arbeit;NW;Nordrhein-Westfalen;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;NW;Nordrhein-Westfalen;ja
+2028;2028-06-05;Mo;Pfingstmontag;NW;Nordrhein-Westfalen;ja
+2028;2028-06-15;Do;Fronleichnam;NW;Nordrhein-Westfalen;nein
+2028;2028-10-03;Di;Tag der Deutschen Einheit;NW;Nordrhein-Westfalen;ja
+2028;2028-11-01;Mi;Allerheiligen;NW;Nordrhein-Westfalen;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2028;2028-12-26;Di;2. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2028;2028-01-01;Sa;Neujahr;RP;Rheinland-Pfalz;ja
+2028;2028-04-14;Fr;Karfreitag;RP;Rheinland-Pfalz;ja
+2028;2028-04-17;Mo;Ostermontag;RP;Rheinland-Pfalz;ja
+2028;2028-05-01;Mo;Tag der Arbeit;RP;Rheinland-Pfalz;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;RP;Rheinland-Pfalz;ja
+2028;2028-06-05;Mo;Pfingstmontag;RP;Rheinland-Pfalz;ja
+2028;2028-06-15;Do;Fronleichnam;RP;Rheinland-Pfalz;nein
+2028;2028-10-03;Di;Tag der Deutschen Einheit;RP;Rheinland-Pfalz;ja
+2028;2028-11-01;Mi;Allerheiligen;RP;Rheinland-Pfalz;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2028;2028-12-26;Di;2. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2028;2028-01-01;Sa;Neujahr;SL;Saarland;ja
+2028;2028-04-14;Fr;Karfreitag;SL;Saarland;ja
+2028;2028-04-17;Mo;Ostermontag;SL;Saarland;ja
+2028;2028-05-01;Mo;Tag der Arbeit;SL;Saarland;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;SL;Saarland;ja
+2028;2028-06-05;Mo;Pfingstmontag;SL;Saarland;ja
+2028;2028-06-15;Do;Fronleichnam;SL;Saarland;nein
+2028;2028-08-15;Di;Mariä Himmelfahrt;SL;Saarland;nein
+2028;2028-10-03;Di;Tag der Deutschen Einheit;SL;Saarland;ja
+2028;2028-11-01;Mi;Allerheiligen;SL;Saarland;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;SL;Saarland;ja
+2028;2028-12-26;Di;2. Weihnachtstag;SL;Saarland;ja
+2028;2028-01-01;Sa;Neujahr;SN;Sachsen;ja
+2028;2028-04-14;Fr;Karfreitag;SN;Sachsen;ja
+2028;2028-04-17;Mo;Ostermontag;SN;Sachsen;ja
+2028;2028-05-01;Mo;Tag der Arbeit;SN;Sachsen;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;SN;Sachsen;ja
+2028;2028-06-05;Mo;Pfingstmontag;SN;Sachsen;ja
+2028;2028-10-03;Di;Tag der Deutschen Einheit;SN;Sachsen;ja
+2028;2028-10-31;Di;Reformationstag;SN;Sachsen;nein
+2028;2028-11-22;Mi;Buß- und Bettag;SN;Sachsen;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;SN;Sachsen;ja
+2028;2028-12-26;Di;2. Weihnachtstag;SN;Sachsen;ja
+2028;2028-01-01;Sa;Neujahr;ST;Sachsen-Anhalt;ja
+2028;2028-01-06;Do;Heilige Drei Könige;ST;Sachsen-Anhalt;nein
+2028;2028-04-14;Fr;Karfreitag;ST;Sachsen-Anhalt;ja
+2028;2028-04-17;Mo;Ostermontag;ST;Sachsen-Anhalt;ja
+2028;2028-05-01;Mo;Tag der Arbeit;ST;Sachsen-Anhalt;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;ST;Sachsen-Anhalt;ja
+2028;2028-06-05;Mo;Pfingstmontag;ST;Sachsen-Anhalt;ja
+2028;2028-10-03;Di;Tag der Deutschen Einheit;ST;Sachsen-Anhalt;ja
+2028;2028-10-31;Di;Reformationstag;ST;Sachsen-Anhalt;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2028;2028-12-26;Di;2. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2028;2028-01-01;Sa;Neujahr;SH;Schleswig-Holstein;ja
+2028;2028-04-14;Fr;Karfreitag;SH;Schleswig-Holstein;ja
+2028;2028-04-17;Mo;Ostermontag;SH;Schleswig-Holstein;ja
+2028;2028-05-01;Mo;Tag der Arbeit;SH;Schleswig-Holstein;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;SH;Schleswig-Holstein;ja
+2028;2028-06-05;Mo;Pfingstmontag;SH;Schleswig-Holstein;ja
+2028;2028-10-03;Di;Tag der Deutschen Einheit;SH;Schleswig-Holstein;ja
+2028;2028-10-31;Di;Reformationstag;SH;Schleswig-Holstein;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;SH;Schleswig-Holstein;ja
+2028;2028-12-26;Di;2. Weihnachtstag;SH;Schleswig-Holstein;ja
+2028;2028-01-01;Sa;Neujahr;TH;Thüringen;ja
+2028;2028-04-14;Fr;Karfreitag;TH;Thüringen;ja
+2028;2028-04-17;Mo;Ostermontag;TH;Thüringen;ja
+2028;2028-05-01;Mo;Tag der Arbeit;TH;Thüringen;ja
+2028;2028-05-25;Do;Christi Himmelfahrt;TH;Thüringen;ja
+2028;2028-06-05;Mo;Pfingstmontag;TH;Thüringen;ja
+2028;2028-09-20;Mi;Weltkindertag;TH;Thüringen;nein
+2028;2028-10-03;Di;Tag der Deutschen Einheit;TH;Thüringen;ja
+2028;2028-10-31;Di;Reformationstag;TH;Thüringen;nein
+2028;2028-12-25;Mo;1. Weihnachtstag;TH;Thüringen;ja
+2028;2028-12-26;Di;2. Weihnachtstag;TH;Thüringen;ja
+2029;2029-01-01;Mo;Neujahr;BW;Baden-Württemberg;ja
+2029;2029-01-06;Sa;Heilige Drei Könige;BW;Baden-Württemberg;nein
+2029;2029-03-30;Fr;Karfreitag;BW;Baden-Württemberg;ja
+2029;2029-04-02;Mo;Ostermontag;BW;Baden-Württemberg;ja
+2029;2029-05-01;Di;Tag der Arbeit;BW;Baden-Württemberg;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;BW;Baden-Württemberg;ja
+2029;2029-05-21;Mo;Pfingstmontag;BW;Baden-Württemberg;ja
+2029;2029-05-31;Do;Fronleichnam;BW;Baden-Württemberg;nein
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;BW;Baden-Württemberg;ja
+2029;2029-11-01;Do;Allerheiligen;BW;Baden-Württemberg;nein
+2029;2029-12-25;Di;1. Weihnachtstag;BW;Baden-Württemberg;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;BW;Baden-Württemberg;ja
+2029;2029-01-01;Mo;Neujahr;BY;Bayern;ja
+2029;2029-01-06;Sa;Heilige Drei Könige;BY;Bayern;nein
+2029;2029-03-30;Fr;Karfreitag;BY;Bayern;ja
+2029;2029-04-02;Mo;Ostermontag;BY;Bayern;ja
+2029;2029-05-01;Di;Tag der Arbeit;BY;Bayern;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;BY;Bayern;ja
+2029;2029-05-21;Mo;Pfingstmontag;BY;Bayern;ja
+2029;2029-05-31;Do;Fronleichnam;BY;Bayern;nein
+2029;2029-08-15;Mi;Mariä Himmelfahrt;BY;Bayern;nein
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;BY;Bayern;ja
+2029;2029-11-01;Do;Allerheiligen;BY;Bayern;nein
+2029;2029-12-25;Di;1. Weihnachtstag;BY;Bayern;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;BY;Bayern;ja
+2029;2029-01-01;Mo;Neujahr;BE;Berlin;ja
+2029;2029-03-08;Do;Internationaler Frauentag;BE;Berlin;nein
+2029;2029-03-30;Fr;Karfreitag;BE;Berlin;ja
+2029;2029-04-02;Mo;Ostermontag;BE;Berlin;ja
+2029;2029-05-01;Di;Tag der Arbeit;BE;Berlin;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;BE;Berlin;ja
+2029;2029-05-21;Mo;Pfingstmontag;BE;Berlin;ja
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;BE;Berlin;ja
+2029;2029-12-25;Di;1. Weihnachtstag;BE;Berlin;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;BE;Berlin;ja
+2029;2029-01-01;Mo;Neujahr;BB;Brandenburg;ja
+2029;2029-03-30;Fr;Karfreitag;BB;Brandenburg;ja
+2029;2029-04-02;Mo;Ostermontag;BB;Brandenburg;ja
+2029;2029-05-01;Di;Tag der Arbeit;BB;Brandenburg;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;BB;Brandenburg;ja
+2029;2029-05-21;Mo;Pfingstmontag;BB;Brandenburg;ja
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;BB;Brandenburg;ja
+2029;2029-10-31;Mi;Reformationstag;BB;Brandenburg;nein
+2029;2029-12-25;Di;1. Weihnachtstag;BB;Brandenburg;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;BB;Brandenburg;ja
+2029;2029-01-01;Mo;Neujahr;HB;Bremen;ja
+2029;2029-03-30;Fr;Karfreitag;HB;Bremen;ja
+2029;2029-04-02;Mo;Ostermontag;HB;Bremen;ja
+2029;2029-05-01;Di;Tag der Arbeit;HB;Bremen;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;HB;Bremen;ja
+2029;2029-05-21;Mo;Pfingstmontag;HB;Bremen;ja
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;HB;Bremen;ja
+2029;2029-10-31;Mi;Reformationstag;HB;Bremen;nein
+2029;2029-12-25;Di;1. Weihnachtstag;HB;Bremen;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;HB;Bremen;ja
+2029;2029-01-01;Mo;Neujahr;HH;Hamburg;ja
+2029;2029-03-30;Fr;Karfreitag;HH;Hamburg;ja
+2029;2029-04-02;Mo;Ostermontag;HH;Hamburg;ja
+2029;2029-05-01;Di;Tag der Arbeit;HH;Hamburg;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;HH;Hamburg;ja
+2029;2029-05-21;Mo;Pfingstmontag;HH;Hamburg;ja
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;HH;Hamburg;ja
+2029;2029-10-31;Mi;Reformationstag;HH;Hamburg;nein
+2029;2029-12-25;Di;1. Weihnachtstag;HH;Hamburg;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;HH;Hamburg;ja
+2029;2029-01-01;Mo;Neujahr;HE;Hessen;ja
+2029;2029-03-30;Fr;Karfreitag;HE;Hessen;ja
+2029;2029-04-02;Mo;Ostermontag;HE;Hessen;ja
+2029;2029-05-01;Di;Tag der Arbeit;HE;Hessen;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;HE;Hessen;ja
+2029;2029-05-21;Mo;Pfingstmontag;HE;Hessen;ja
+2029;2029-05-31;Do;Fronleichnam;HE;Hessen;nein
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;HE;Hessen;ja
+2029;2029-12-25;Di;1. Weihnachtstag;HE;Hessen;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;HE;Hessen;ja
+2029;2029-01-01;Mo;Neujahr;MV;Mecklenburg-Vorpommern;ja
+2029;2029-03-08;Do;Internationaler Frauentag;MV;Mecklenburg-Vorpommern;nein
+2029;2029-03-30;Fr;Karfreitag;MV;Mecklenburg-Vorpommern;ja
+2029;2029-04-02;Mo;Ostermontag;MV;Mecklenburg-Vorpommern;ja
+2029;2029-05-01;Di;Tag der Arbeit;MV;Mecklenburg-Vorpommern;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;MV;Mecklenburg-Vorpommern;ja
+2029;2029-05-21;Mo;Pfingstmontag;MV;Mecklenburg-Vorpommern;ja
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;MV;Mecklenburg-Vorpommern;ja
+2029;2029-10-31;Mi;Reformationstag;MV;Mecklenburg-Vorpommern;nein
+2029;2029-12-25;Di;1. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2029;2029-01-01;Mo;Neujahr;NI;Niedersachsen;ja
+2029;2029-03-30;Fr;Karfreitag;NI;Niedersachsen;ja
+2029;2029-04-02;Mo;Ostermontag;NI;Niedersachsen;ja
+2029;2029-05-01;Di;Tag der Arbeit;NI;Niedersachsen;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;NI;Niedersachsen;ja
+2029;2029-05-21;Mo;Pfingstmontag;NI;Niedersachsen;ja
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;NI;Niedersachsen;ja
+2029;2029-10-31;Mi;Reformationstag;NI;Niedersachsen;nein
+2029;2029-12-25;Di;1. Weihnachtstag;NI;Niedersachsen;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;NI;Niedersachsen;ja
+2029;2029-01-01;Mo;Neujahr;NW;Nordrhein-Westfalen;ja
+2029;2029-03-30;Fr;Karfreitag;NW;Nordrhein-Westfalen;ja
+2029;2029-04-02;Mo;Ostermontag;NW;Nordrhein-Westfalen;ja
+2029;2029-05-01;Di;Tag der Arbeit;NW;Nordrhein-Westfalen;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;NW;Nordrhein-Westfalen;ja
+2029;2029-05-21;Mo;Pfingstmontag;NW;Nordrhein-Westfalen;ja
+2029;2029-05-31;Do;Fronleichnam;NW;Nordrhein-Westfalen;nein
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;NW;Nordrhein-Westfalen;ja
+2029;2029-11-01;Do;Allerheiligen;NW;Nordrhein-Westfalen;nein
+2029;2029-12-25;Di;1. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2029;2029-01-01;Mo;Neujahr;RP;Rheinland-Pfalz;ja
+2029;2029-03-30;Fr;Karfreitag;RP;Rheinland-Pfalz;ja
+2029;2029-04-02;Mo;Ostermontag;RP;Rheinland-Pfalz;ja
+2029;2029-05-01;Di;Tag der Arbeit;RP;Rheinland-Pfalz;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;RP;Rheinland-Pfalz;ja
+2029;2029-05-21;Mo;Pfingstmontag;RP;Rheinland-Pfalz;ja
+2029;2029-05-31;Do;Fronleichnam;RP;Rheinland-Pfalz;nein
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;RP;Rheinland-Pfalz;ja
+2029;2029-11-01;Do;Allerheiligen;RP;Rheinland-Pfalz;nein
+2029;2029-12-25;Di;1. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2029;2029-01-01;Mo;Neujahr;SL;Saarland;ja
+2029;2029-03-30;Fr;Karfreitag;SL;Saarland;ja
+2029;2029-04-02;Mo;Ostermontag;SL;Saarland;ja
+2029;2029-05-01;Di;Tag der Arbeit;SL;Saarland;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;SL;Saarland;ja
+2029;2029-05-21;Mo;Pfingstmontag;SL;Saarland;ja
+2029;2029-05-31;Do;Fronleichnam;SL;Saarland;nein
+2029;2029-08-15;Mi;Mariä Himmelfahrt;SL;Saarland;nein
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;SL;Saarland;ja
+2029;2029-11-01;Do;Allerheiligen;SL;Saarland;nein
+2029;2029-12-25;Di;1. Weihnachtstag;SL;Saarland;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;SL;Saarland;ja
+2029;2029-01-01;Mo;Neujahr;SN;Sachsen;ja
+2029;2029-03-30;Fr;Karfreitag;SN;Sachsen;ja
+2029;2029-04-02;Mo;Ostermontag;SN;Sachsen;ja
+2029;2029-05-01;Di;Tag der Arbeit;SN;Sachsen;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;SN;Sachsen;ja
+2029;2029-05-21;Mo;Pfingstmontag;SN;Sachsen;ja
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;SN;Sachsen;ja
+2029;2029-10-31;Mi;Reformationstag;SN;Sachsen;nein
+2029;2029-11-21;Mi;Buß- und Bettag;SN;Sachsen;nein
+2029;2029-12-25;Di;1. Weihnachtstag;SN;Sachsen;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;SN;Sachsen;ja
+2029;2029-01-01;Mo;Neujahr;ST;Sachsen-Anhalt;ja
+2029;2029-01-06;Sa;Heilige Drei Könige;ST;Sachsen-Anhalt;nein
+2029;2029-03-30;Fr;Karfreitag;ST;Sachsen-Anhalt;ja
+2029;2029-04-02;Mo;Ostermontag;ST;Sachsen-Anhalt;ja
+2029;2029-05-01;Di;Tag der Arbeit;ST;Sachsen-Anhalt;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;ST;Sachsen-Anhalt;ja
+2029;2029-05-21;Mo;Pfingstmontag;ST;Sachsen-Anhalt;ja
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;ST;Sachsen-Anhalt;ja
+2029;2029-10-31;Mi;Reformationstag;ST;Sachsen-Anhalt;nein
+2029;2029-12-25;Di;1. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2029;2029-01-01;Mo;Neujahr;SH;Schleswig-Holstein;ja
+2029;2029-03-30;Fr;Karfreitag;SH;Schleswig-Holstein;ja
+2029;2029-04-02;Mo;Ostermontag;SH;Schleswig-Holstein;ja
+2029;2029-05-01;Di;Tag der Arbeit;SH;Schleswig-Holstein;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;SH;Schleswig-Holstein;ja
+2029;2029-05-21;Mo;Pfingstmontag;SH;Schleswig-Holstein;ja
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;SH;Schleswig-Holstein;ja
+2029;2029-10-31;Mi;Reformationstag;SH;Schleswig-Holstein;nein
+2029;2029-12-25;Di;1. Weihnachtstag;SH;Schleswig-Holstein;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;SH;Schleswig-Holstein;ja
+2029;2029-01-01;Mo;Neujahr;TH;Thüringen;ja
+2029;2029-03-30;Fr;Karfreitag;TH;Thüringen;ja
+2029;2029-04-02;Mo;Ostermontag;TH;Thüringen;ja
+2029;2029-05-01;Di;Tag der Arbeit;TH;Thüringen;ja
+2029;2029-05-10;Do;Christi Himmelfahrt;TH;Thüringen;ja
+2029;2029-05-21;Mo;Pfingstmontag;TH;Thüringen;ja
+2029;2029-09-20;Do;Weltkindertag;TH;Thüringen;nein
+2029;2029-10-03;Mi;Tag der Deutschen Einheit;TH;Thüringen;ja
+2029;2029-10-31;Mi;Reformationstag;TH;Thüringen;nein
+2029;2029-12-25;Di;1. Weihnachtstag;TH;Thüringen;ja
+2029;2029-12-26;Mi;2. Weihnachtstag;TH;Thüringen;ja
+2030;2030-01-01;Di;Neujahr;BW;Baden-Württemberg;ja
+2030;2030-01-06;So;Heilige Drei Könige;BW;Baden-Württemberg;nein
+2030;2030-04-19;Fr;Karfreitag;BW;Baden-Württemberg;ja
+2030;2030-04-22;Mo;Ostermontag;BW;Baden-Württemberg;ja
+2030;2030-05-01;Mi;Tag der Arbeit;BW;Baden-Württemberg;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;BW;Baden-Württemberg;ja
+2030;2030-06-10;Mo;Pfingstmontag;BW;Baden-Württemberg;ja
+2030;2030-06-20;Do;Fronleichnam;BW;Baden-Württemberg;nein
+2030;2030-10-03;Do;Tag der Deutschen Einheit;BW;Baden-Württemberg;ja
+2030;2030-11-01;Fr;Allerheiligen;BW;Baden-Württemberg;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;BW;Baden-Württemberg;ja
+2030;2030-12-26;Do;2. Weihnachtstag;BW;Baden-Württemberg;ja
+2030;2030-01-01;Di;Neujahr;BY;Bayern;ja
+2030;2030-01-06;So;Heilige Drei Könige;BY;Bayern;nein
+2030;2030-04-19;Fr;Karfreitag;BY;Bayern;ja
+2030;2030-04-22;Mo;Ostermontag;BY;Bayern;ja
+2030;2030-05-01;Mi;Tag der Arbeit;BY;Bayern;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;BY;Bayern;ja
+2030;2030-06-10;Mo;Pfingstmontag;BY;Bayern;ja
+2030;2030-06-20;Do;Fronleichnam;BY;Bayern;nein
+2030;2030-08-15;Do;Mariä Himmelfahrt;BY;Bayern;nein
+2030;2030-10-03;Do;Tag der Deutschen Einheit;BY;Bayern;ja
+2030;2030-11-01;Fr;Allerheiligen;BY;Bayern;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;BY;Bayern;ja
+2030;2030-12-26;Do;2. Weihnachtstag;BY;Bayern;ja
+2030;2030-01-01;Di;Neujahr;BE;Berlin;ja
+2030;2030-03-08;Fr;Internationaler Frauentag;BE;Berlin;nein
+2030;2030-04-19;Fr;Karfreitag;BE;Berlin;ja
+2030;2030-04-22;Mo;Ostermontag;BE;Berlin;ja
+2030;2030-05-01;Mi;Tag der Arbeit;BE;Berlin;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;BE;Berlin;ja
+2030;2030-06-10;Mo;Pfingstmontag;BE;Berlin;ja
+2030;2030-10-03;Do;Tag der Deutschen Einheit;BE;Berlin;ja
+2030;2030-12-25;Mi;1. Weihnachtstag;BE;Berlin;ja
+2030;2030-12-26;Do;2. Weihnachtstag;BE;Berlin;ja
+2030;2030-01-01;Di;Neujahr;BB;Brandenburg;ja
+2030;2030-04-19;Fr;Karfreitag;BB;Brandenburg;ja
+2030;2030-04-22;Mo;Ostermontag;BB;Brandenburg;ja
+2030;2030-05-01;Mi;Tag der Arbeit;BB;Brandenburg;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;BB;Brandenburg;ja
+2030;2030-06-10;Mo;Pfingstmontag;BB;Brandenburg;ja
+2030;2030-10-03;Do;Tag der Deutschen Einheit;BB;Brandenburg;ja
+2030;2030-10-31;Do;Reformationstag;BB;Brandenburg;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;BB;Brandenburg;ja
+2030;2030-12-26;Do;2. Weihnachtstag;BB;Brandenburg;ja
+2030;2030-01-01;Di;Neujahr;HB;Bremen;ja
+2030;2030-04-19;Fr;Karfreitag;HB;Bremen;ja
+2030;2030-04-22;Mo;Ostermontag;HB;Bremen;ja
+2030;2030-05-01;Mi;Tag der Arbeit;HB;Bremen;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;HB;Bremen;ja
+2030;2030-06-10;Mo;Pfingstmontag;HB;Bremen;ja
+2030;2030-10-03;Do;Tag der Deutschen Einheit;HB;Bremen;ja
+2030;2030-10-31;Do;Reformationstag;HB;Bremen;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;HB;Bremen;ja
+2030;2030-12-26;Do;2. Weihnachtstag;HB;Bremen;ja
+2030;2030-01-01;Di;Neujahr;HH;Hamburg;ja
+2030;2030-04-19;Fr;Karfreitag;HH;Hamburg;ja
+2030;2030-04-22;Mo;Ostermontag;HH;Hamburg;ja
+2030;2030-05-01;Mi;Tag der Arbeit;HH;Hamburg;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;HH;Hamburg;ja
+2030;2030-06-10;Mo;Pfingstmontag;HH;Hamburg;ja
+2030;2030-10-03;Do;Tag der Deutschen Einheit;HH;Hamburg;ja
+2030;2030-10-31;Do;Reformationstag;HH;Hamburg;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;HH;Hamburg;ja
+2030;2030-12-26;Do;2. Weihnachtstag;HH;Hamburg;ja
+2030;2030-01-01;Di;Neujahr;HE;Hessen;ja
+2030;2030-04-19;Fr;Karfreitag;HE;Hessen;ja
+2030;2030-04-22;Mo;Ostermontag;HE;Hessen;ja
+2030;2030-05-01;Mi;Tag der Arbeit;HE;Hessen;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;HE;Hessen;ja
+2030;2030-06-10;Mo;Pfingstmontag;HE;Hessen;ja
+2030;2030-06-20;Do;Fronleichnam;HE;Hessen;nein
+2030;2030-10-03;Do;Tag der Deutschen Einheit;HE;Hessen;ja
+2030;2030-12-25;Mi;1. Weihnachtstag;HE;Hessen;ja
+2030;2030-12-26;Do;2. Weihnachtstag;HE;Hessen;ja
+2030;2030-01-01;Di;Neujahr;MV;Mecklenburg-Vorpommern;ja
+2030;2030-03-08;Fr;Internationaler Frauentag;MV;Mecklenburg-Vorpommern;nein
+2030;2030-04-19;Fr;Karfreitag;MV;Mecklenburg-Vorpommern;ja
+2030;2030-04-22;Mo;Ostermontag;MV;Mecklenburg-Vorpommern;ja
+2030;2030-05-01;Mi;Tag der Arbeit;MV;Mecklenburg-Vorpommern;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;MV;Mecklenburg-Vorpommern;ja
+2030;2030-06-10;Mo;Pfingstmontag;MV;Mecklenburg-Vorpommern;ja
+2030;2030-10-03;Do;Tag der Deutschen Einheit;MV;Mecklenburg-Vorpommern;ja
+2030;2030-10-31;Do;Reformationstag;MV;Mecklenburg-Vorpommern;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2030;2030-12-26;Do;2. Weihnachtstag;MV;Mecklenburg-Vorpommern;ja
+2030;2030-01-01;Di;Neujahr;NI;Niedersachsen;ja
+2030;2030-04-19;Fr;Karfreitag;NI;Niedersachsen;ja
+2030;2030-04-22;Mo;Ostermontag;NI;Niedersachsen;ja
+2030;2030-05-01;Mi;Tag der Arbeit;NI;Niedersachsen;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;NI;Niedersachsen;ja
+2030;2030-06-10;Mo;Pfingstmontag;NI;Niedersachsen;ja
+2030;2030-10-03;Do;Tag der Deutschen Einheit;NI;Niedersachsen;ja
+2030;2030-10-31;Do;Reformationstag;NI;Niedersachsen;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;NI;Niedersachsen;ja
+2030;2030-12-26;Do;2. Weihnachtstag;NI;Niedersachsen;ja
+2030;2030-01-01;Di;Neujahr;NW;Nordrhein-Westfalen;ja
+2030;2030-04-19;Fr;Karfreitag;NW;Nordrhein-Westfalen;ja
+2030;2030-04-22;Mo;Ostermontag;NW;Nordrhein-Westfalen;ja
+2030;2030-05-01;Mi;Tag der Arbeit;NW;Nordrhein-Westfalen;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;NW;Nordrhein-Westfalen;ja
+2030;2030-06-10;Mo;Pfingstmontag;NW;Nordrhein-Westfalen;ja
+2030;2030-06-20;Do;Fronleichnam;NW;Nordrhein-Westfalen;nein
+2030;2030-10-03;Do;Tag der Deutschen Einheit;NW;Nordrhein-Westfalen;ja
+2030;2030-11-01;Fr;Allerheiligen;NW;Nordrhein-Westfalen;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2030;2030-12-26;Do;2. Weihnachtstag;NW;Nordrhein-Westfalen;ja
+2030;2030-01-01;Di;Neujahr;RP;Rheinland-Pfalz;ja
+2030;2030-04-19;Fr;Karfreitag;RP;Rheinland-Pfalz;ja
+2030;2030-04-22;Mo;Ostermontag;RP;Rheinland-Pfalz;ja
+2030;2030-05-01;Mi;Tag der Arbeit;RP;Rheinland-Pfalz;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;RP;Rheinland-Pfalz;ja
+2030;2030-06-10;Mo;Pfingstmontag;RP;Rheinland-Pfalz;ja
+2030;2030-06-20;Do;Fronleichnam;RP;Rheinland-Pfalz;nein
+2030;2030-10-03;Do;Tag der Deutschen Einheit;RP;Rheinland-Pfalz;ja
+2030;2030-11-01;Fr;Allerheiligen;RP;Rheinland-Pfalz;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2030;2030-12-26;Do;2. Weihnachtstag;RP;Rheinland-Pfalz;ja
+2030;2030-01-01;Di;Neujahr;SL;Saarland;ja
+2030;2030-04-19;Fr;Karfreitag;SL;Saarland;ja
+2030;2030-04-22;Mo;Ostermontag;SL;Saarland;ja
+2030;2030-05-01;Mi;Tag der Arbeit;SL;Saarland;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;SL;Saarland;ja
+2030;2030-06-10;Mo;Pfingstmontag;SL;Saarland;ja
+2030;2030-06-20;Do;Fronleichnam;SL;Saarland;nein
+2030;2030-08-15;Do;Mariä Himmelfahrt;SL;Saarland;nein
+2030;2030-10-03;Do;Tag der Deutschen Einheit;SL;Saarland;ja
+2030;2030-11-01;Fr;Allerheiligen;SL;Saarland;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;SL;Saarland;ja
+2030;2030-12-26;Do;2. Weihnachtstag;SL;Saarland;ja
+2030;2030-01-01;Di;Neujahr;SN;Sachsen;ja
+2030;2030-04-19;Fr;Karfreitag;SN;Sachsen;ja
+2030;2030-04-22;Mo;Ostermontag;SN;Sachsen;ja
+2030;2030-05-01;Mi;Tag der Arbeit;SN;Sachsen;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;SN;Sachsen;ja
+2030;2030-06-10;Mo;Pfingstmontag;SN;Sachsen;ja
+2030;2030-10-03;Do;Tag der Deutschen Einheit;SN;Sachsen;ja
+2030;2030-10-31;Do;Reformationstag;SN;Sachsen;nein
+2030;2030-11-20;Mi;Buß- und Bettag;SN;Sachsen;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;SN;Sachsen;ja
+2030;2030-12-26;Do;2. Weihnachtstag;SN;Sachsen;ja
+2030;2030-01-01;Di;Neujahr;ST;Sachsen-Anhalt;ja
+2030;2030-01-06;So;Heilige Drei Könige;ST;Sachsen-Anhalt;nein
+2030;2030-04-19;Fr;Karfreitag;ST;Sachsen-Anhalt;ja
+2030;2030-04-22;Mo;Ostermontag;ST;Sachsen-Anhalt;ja
+2030;2030-05-01;Mi;Tag der Arbeit;ST;Sachsen-Anhalt;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;ST;Sachsen-Anhalt;ja
+2030;2030-06-10;Mo;Pfingstmontag;ST;Sachsen-Anhalt;ja
+2030;2030-10-03;Do;Tag der Deutschen Einheit;ST;Sachsen-Anhalt;ja
+2030;2030-10-31;Do;Reformationstag;ST;Sachsen-Anhalt;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2030;2030-12-26;Do;2. Weihnachtstag;ST;Sachsen-Anhalt;ja
+2030;2030-01-01;Di;Neujahr;SH;Schleswig-Holstein;ja
+2030;2030-04-19;Fr;Karfreitag;SH;Schleswig-Holstein;ja
+2030;2030-04-22;Mo;Ostermontag;SH;Schleswig-Holstein;ja
+2030;2030-05-01;Mi;Tag der Arbeit;SH;Schleswig-Holstein;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;SH;Schleswig-Holstein;ja
+2030;2030-06-10;Mo;Pfingstmontag;SH;Schleswig-Holstein;ja
+2030;2030-10-03;Do;Tag der Deutschen Einheit;SH;Schleswig-Holstein;ja
+2030;2030-10-31;Do;Reformationstag;SH;Schleswig-Holstein;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;SH;Schleswig-Holstein;ja
+2030;2030-12-26;Do;2. Weihnachtstag;SH;Schleswig-Holstein;ja
+2030;2030-01-01;Di;Neujahr;TH;Thüringen;ja
+2030;2030-04-19;Fr;Karfreitag;TH;Thüringen;ja
+2030;2030-04-22;Mo;Ostermontag;TH;Thüringen;ja
+2030;2030-05-01;Mi;Tag der Arbeit;TH;Thüringen;ja
+2030;2030-05-30;Do;Christi Himmelfahrt;TH;Thüringen;ja
+2030;2030-06-10;Mo;Pfingstmontag;TH;Thüringen;ja
+2030;2030-09-20;Fr;Weltkindertag;TH;Thüringen;nein
+2030;2030-10-03;Do;Tag der Deutschen Einheit;TH;Thüringen;ja
+2030;2030-10-31;Do;Reformationstag;TH;Thüringen;nein
+2030;2030-12-25;Mi;1. Weihnachtstag;TH;Thüringen;ja
+2030;2030-12-26;Do;2. Weihnachtstag;TH;Thüringen;ja

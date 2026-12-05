@@ -1,0 +1,1113 @@
+{
+  "jahr": 2029,
+  "bundesweit": [
+    {
+      "datum": "2029-01-01",
+      "name": "Neujahr"
+    },
+    {
+      "datum": "2029-03-30",
+      "name": "Karfreitag"
+    },
+    {
+      "datum": "2029-04-02",
+      "name": "Ostermontag"
+    },
+    {
+      "datum": "2029-05-01",
+      "name": "Tag der Arbeit"
+    },
+    {
+      "datum": "2029-05-10",
+      "name": "Christi Himmelfahrt"
+    },
+    {
+      "datum": "2029-05-21",
+      "name": "Pfingstmontag"
+    },
+    {
+      "datum": "2029-10-03",
+      "name": "Tag der Deutschen Einheit"
+    },
+    {
+      "datum": "2029-12-25",
+      "name": "1. Weihnachtstag"
+    },
+    {
+      "datum": "2029-12-26",
+      "name": "2. Weihnachtstag"
+    }
+  ],
+  "laender": {
+    "BW": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-01-06",
+        "wochentag": "Sa",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-31",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-11-01",
+        "wochentag": "Do",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BY": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-01-06",
+        "wochentag": "Sa",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-31",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-08-15",
+        "wochentag": "Mi",
+        "name": "Mariä Himmelfahrt",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-11-01",
+        "wochentag": "Do",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BE": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-08",
+        "wochentag": "Do",
+        "name": "Internationaler Frauentag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BB": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-31",
+        "wochentag": "Mi",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HB": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-31",
+        "wochentag": "Mi",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HH": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-31",
+        "wochentag": "Mi",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HE": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-31",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "MV": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-08",
+        "wochentag": "Do",
+        "name": "Internationaler Frauentag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-31",
+        "wochentag": "Mi",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "NI": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-31",
+        "wochentag": "Mi",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "NW": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-31",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-11-01",
+        "wochentag": "Do",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "RP": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-31",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-11-01",
+        "wochentag": "Do",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SL": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-31",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-08-15",
+        "wochentag": "Mi",
+        "name": "Mariä Himmelfahrt",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-11-01",
+        "wochentag": "Do",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SN": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-31",
+        "wochentag": "Mi",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-11-21",
+        "wochentag": "Mi",
+        "name": "Buß- und Bettag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "ST": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-01-06",
+        "wochentag": "Sa",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-31",
+        "wochentag": "Mi",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SH": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-31",
+        "wochentag": "Mi",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "TH": [
+      {
+        "datum": "2029-01-01",
+        "wochentag": "Mo",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-03-30",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-04-02",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-01",
+        "wochentag": "Di",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-10",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-05-21",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-09-20",
+        "wochentag": "Do",
+        "name": "Weltkindertag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-10-03",
+        "wochentag": "Mi",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-10-31",
+        "wochentag": "Mi",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2029-12-25",
+        "wochentag": "Di",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2029-12-26",
+        "wochentag": "Mi",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ]
+  }
+}

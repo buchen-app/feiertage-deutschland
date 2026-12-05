@@ -1,0 +1,1113 @@
+{
+  "jahr": 2028,
+  "bundesweit": [
+    {
+      "datum": "2028-01-01",
+      "name": "Neujahr"
+    },
+    {
+      "datum": "2028-04-14",
+      "name": "Karfreitag"
+    },
+    {
+      "datum": "2028-04-17",
+      "name": "Ostermontag"
+    },
+    {
+      "datum": "2028-05-01",
+      "name": "Tag der Arbeit"
+    },
+    {
+      "datum": "2028-05-25",
+      "name": "Christi Himmelfahrt"
+    },
+    {
+      "datum": "2028-06-05",
+      "name": "Pfingstmontag"
+    },
+    {
+      "datum": "2028-10-03",
+      "name": "Tag der Deutschen Einheit"
+    },
+    {
+      "datum": "2028-12-25",
+      "name": "1. Weihnachtstag"
+    },
+    {
+      "datum": "2028-12-26",
+      "name": "2. Weihnachtstag"
+    }
+  ],
+  "laender": {
+    "BW": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-01-06",
+        "wochentag": "Do",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-15",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-11-01",
+        "wochentag": "Mi",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BY": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-01-06",
+        "wochentag": "Do",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-15",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-08-15",
+        "wochentag": "Di",
+        "name": "Mariä Himmelfahrt",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-11-01",
+        "wochentag": "Mi",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BE": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-03-08",
+        "wochentag": "Mi",
+        "name": "Internationaler Frauentag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BB": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-31",
+        "wochentag": "Di",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HB": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-31",
+        "wochentag": "Di",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HH": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-31",
+        "wochentag": "Di",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HE": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-15",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "MV": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-03-08",
+        "wochentag": "Mi",
+        "name": "Internationaler Frauentag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-31",
+        "wochentag": "Di",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "NI": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-31",
+        "wochentag": "Di",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "NW": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-15",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-11-01",
+        "wochentag": "Mi",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "RP": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-15",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-11-01",
+        "wochentag": "Mi",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SL": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-15",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-08-15",
+        "wochentag": "Di",
+        "name": "Mariä Himmelfahrt",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-11-01",
+        "wochentag": "Mi",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SN": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-31",
+        "wochentag": "Di",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-11-22",
+        "wochentag": "Mi",
+        "name": "Buß- und Bettag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "ST": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-01-06",
+        "wochentag": "Do",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-31",
+        "wochentag": "Di",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SH": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-31",
+        "wochentag": "Di",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "TH": [
+      {
+        "datum": "2028-01-01",
+        "wochentag": "Sa",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-14",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-04-17",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-01",
+        "wochentag": "Mo",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-05-25",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-06-05",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-09-20",
+        "wochentag": "Mi",
+        "name": "Weltkindertag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-10-03",
+        "wochentag": "Di",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-10-31",
+        "wochentag": "Di",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2028-12-25",
+        "wochentag": "Mo",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2028-12-26",
+        "wochentag": "Di",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ]
+  }
+}

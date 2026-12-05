@@ -1,1 +1,1113 @@
-{}
+{
+  "jahr": 2026,
+  "bundesweit": [
+    {
+      "datum": "2026-01-01",
+      "name": "Neujahr"
+    },
+    {
+      "datum": "2026-04-03",
+      "name": "Karfreitag"
+    },
+    {
+      "datum": "2026-04-06",
+      "name": "Ostermontag"
+    },
+    {
+      "datum": "2026-05-01",
+      "name": "Tag der Arbeit"
+    },
+    {
+      "datum": "2026-05-14",
+      "name": "Christi Himmelfahrt"
+    },
+    {
+      "datum": "2026-05-25",
+      "name": "Pfingstmontag"
+    },
+    {
+      "datum": "2026-10-03",
+      "name": "Tag der Deutschen Einheit"
+    },
+    {
+      "datum": "2026-12-25",
+      "name": "1. Weihnachtstag"
+    },
+    {
+      "datum": "2026-12-26",
+      "name": "2. Weihnachtstag"
+    }
+  ],
+  "laender": {
+    "BW": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-01-06",
+        "wochentag": "Di",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-06-04",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-11-01",
+        "wochentag": "So",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BY": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-01-06",
+        "wochentag": "Di",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-06-04",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-08-15",
+        "wochentag": "Sa",
+        "name": "Mariä Himmelfahrt",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-11-01",
+        "wochentag": "So",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BE": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-03-08",
+        "wochentag": "So",
+        "name": "Internationaler Frauentag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BB": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-31",
+        "wochentag": "Sa",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HB": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-31",
+        "wochentag": "Sa",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HH": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-31",
+        "wochentag": "Sa",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HE": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-06-04",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "MV": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-03-08",
+        "wochentag": "So",
+        "name": "Internationaler Frauentag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-31",
+        "wochentag": "Sa",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "NI": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-31",
+        "wochentag": "Sa",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "NW": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-06-04",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-11-01",
+        "wochentag": "So",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "RP": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-06-04",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-11-01",
+        "wochentag": "So",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SL": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-06-04",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-08-15",
+        "wochentag": "Sa",
+        "name": "Mariä Himmelfahrt",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-11-01",
+        "wochentag": "So",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SN": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-31",
+        "wochentag": "Sa",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-11-18",
+        "wochentag": "Mi",
+        "name": "Buß- und Bettag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "ST": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-01-06",
+        "wochentag": "Di",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-31",
+        "wochentag": "Sa",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SH": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-31",
+        "wochentag": "Sa",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "TH": [
+      {
+        "datum": "2026-01-01",
+        "wochentag": "Do",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-03",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-04-06",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-01",
+        "wochentag": "Fr",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-14",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-05-25",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-09-20",
+        "wochentag": "So",
+        "name": "Weltkindertag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-10-03",
+        "wochentag": "Sa",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-10-31",
+        "wochentag": "Sa",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2026-12-25",
+        "wochentag": "Fr",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2026-12-26",
+        "wochentag": "Sa",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ]
+  }
+}

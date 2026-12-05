@@ -1,0 +1,1113 @@
+{
+  "jahr": 2030,
+  "bundesweit": [
+    {
+      "datum": "2030-01-01",
+      "name": "Neujahr"
+    },
+    {
+      "datum": "2030-04-19",
+      "name": "Karfreitag"
+    },
+    {
+      "datum": "2030-04-22",
+      "name": "Ostermontag"
+    },
+    {
+      "datum": "2030-05-01",
+      "name": "Tag der Arbeit"
+    },
+    {
+      "datum": "2030-05-30",
+      "name": "Christi Himmelfahrt"
+    },
+    {
+      "datum": "2030-06-10",
+      "name": "Pfingstmontag"
+    },
+    {
+      "datum": "2030-10-03",
+      "name": "Tag der Deutschen Einheit"
+    },
+    {
+      "datum": "2030-12-25",
+      "name": "1. Weihnachtstag"
+    },
+    {
+      "datum": "2030-12-26",
+      "name": "2. Weihnachtstag"
+    }
+  ],
+  "laender": {
+    "BW": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-01-06",
+        "wochentag": "So",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-20",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-11-01",
+        "wochentag": "Fr",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BY": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-01-06",
+        "wochentag": "So",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-20",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-08-15",
+        "wochentag": "Do",
+        "name": "Mariä Himmelfahrt",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-11-01",
+        "wochentag": "Fr",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BE": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-03-08",
+        "wochentag": "Fr",
+        "name": "Internationaler Frauentag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "BB": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-31",
+        "wochentag": "Do",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HB": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-31",
+        "wochentag": "Do",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HH": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-31",
+        "wochentag": "Do",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "HE": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-20",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "MV": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-03-08",
+        "wochentag": "Fr",
+        "name": "Internationaler Frauentag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-31",
+        "wochentag": "Do",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "NI": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-31",
+        "wochentag": "Do",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "NW": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-20",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-11-01",
+        "wochentag": "Fr",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "RP": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-20",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-11-01",
+        "wochentag": "Fr",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SL": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-20",
+        "wochentag": "Do",
+        "name": "Fronleichnam",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-08-15",
+        "wochentag": "Do",
+        "name": "Mariä Himmelfahrt",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-11-01",
+        "wochentag": "Fr",
+        "name": "Allerheiligen",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SN": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-31",
+        "wochentag": "Do",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-11-20",
+        "wochentag": "Mi",
+        "name": "Buß- und Bettag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "ST": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-01-06",
+        "wochentag": "So",
+        "name": "Heilige Drei Könige",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-31",
+        "wochentag": "Do",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "SH": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-31",
+        "wochentag": "Do",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ],
+    "TH": [
+      {
+        "datum": "2030-01-01",
+        "wochentag": "Di",
+        "name": "Neujahr",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-19",
+        "wochentag": "Fr",
+        "name": "Karfreitag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-04-22",
+        "wochentag": "Mo",
+        "name": "Ostermontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-01",
+        "wochentag": "Mi",
+        "name": "Tag der Arbeit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-05-30",
+        "wochentag": "Do",
+        "name": "Christi Himmelfahrt",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-06-10",
+        "wochentag": "Mo",
+        "name": "Pfingstmontag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-09-20",
+        "wochentag": "Fr",
+        "name": "Weltkindertag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-10-03",
+        "wochentag": "Do",
+        "name": "Tag der Deutschen Einheit",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-10-31",
+        "wochentag": "Do",
+        "name": "Reformationstag",
+        "bundesweit": false
+      },
+      {
+        "datum": "2030-12-25",
+        "wochentag": "Mi",
+        "name": "1. Weihnachtstag",
+        "bundesweit": true
+      },
+      {
+        "datum": "2030-12-26",
+        "wochentag": "Do",
+        "name": "2. Weihnachtstag",
+        "bundesweit": true
+      }
+    ]
+  }
+}
